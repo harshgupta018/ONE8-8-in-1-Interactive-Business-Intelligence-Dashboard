@@ -12,7 +12,7 @@ An interactive **Power BI Business Intelligence Dashboard** designed to analyze 
 - **Reports:** Consolidated KPIs and business reporting.
 
 ## Tools Used
-Power BI, DAX, Excel
+Power BI, DAX, Power Query Editor
 
 ## Disclaimer
 This is an independent portfolio project built using sample data and is not ONE8's official internal business data.
